@@ -1,0 +1,202 @@
+{
+  "name": "German Providers",
+  "version": "1.0.9",
+  "description": "Deutsche Quellen für Nuvio – portiert von Bnyro/GermanProviders (CloudStream)",
+  "author": "InvalidPandaa",
+  "scrapers": [
+    {
+      "id": "filmfrei24",
+      "name": "FilmFrei24",
+      "version": "1.0.9",
+      "filename": "providers/filmfrei24.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=filmfrei24.com&sz=128"
+    },
+    {
+      "id": "filmo",
+      "name": "Filmo",
+      "version": "1.0.9",
+      "filename": "providers/filmo.js",
+      "supportedTypes": [
+        "movie"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=filmo.to&sz=128"
+    },
+    {
+      "id": "serienstream",
+      "name": "Serienstream",
+      "version": "1.0.9",
+      "filename": "providers/serienstream.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=serienstream.to&sz=128"
+    },
+    {
+      "id": "aniworld",
+      "name": "Aniworld",
+      "version": "1.0.9",
+      "filename": "providers/aniworld.js",
+      "supportedTypes": [
+        "tv",
+        "movie"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=aniworld.to&sz=128"
+    },
+    {
+      "id": "huhuto",
+      "name": "Huhu",
+      "version": "1.0.9",
+      "filename": "providers/huhuto.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=huhu.to&sz=128"
+    },
+    {
+      "id": "filmpalast",
+      "name": "FilmPalast",
+      "version": "1.0.9",
+      "filename": "providers/filmpalast.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=filmpalast.to&sz=128"
+    },
+    {
+      "id": "megakino",
+      "name": "Megakino",
+      "version": "1.0.9",
+      "filename": "providers/megakino.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=megakino21.com&sz=128"
+    },
+    {
+      "id": "hdfilme",
+      "name": "HDFilme",
+      "version": "1.0.9",
+      "filename": "providers/hdfilme.js",
+      "supportedTypes": [
+        "movie"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=hdfilme.cafe&sz=128"
+    },
+    {
+      "id": "kinoking",
+      "name": "KinoKing",
+      "version": "1.0.9",
+      "filename": "providers/kinoking.js",
+      "supportedTypes": [
+        "tv"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=kinoking.cc&sz=128"
+    },
+    {
+      "id": "movie2k",
+      "name": "Movie2k",
+      "version": "1.0.9",
+      "filename": "providers/movie2k.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=movie2k.ch&sz=128"
+    },
+    {
+      "id": "streamcloud",
+      "name": "Streamcloud",
+      "version": "1.0.9",
+      "filename": "providers/streamcloud.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "contentLanguage": [
+        "de"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=streamcloud.date&sz=128"
+    }
+  ]
+}
